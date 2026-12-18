@@ -8,7 +8,7 @@
 
 ![由 LootTurn 生成的红心、金币和宝石旋转动画](https://raw.githubusercontent.com/DonkyLi/DonkyLi/main/assets/lootturn-preview.gif)
 
-**[下载免费试用版 · ZIP](https://raw.githubusercontent.com/DonkyLi/DonkyLi/main/downloads/LootTurn-1.0-Demo.zip)**  ·  [我的爱发电主页](https://afdian.com/a/donky)
+**[下载免费试用版 · ZIP · 44 KB](https://github.com/DonkyLi/DonkyLi/releases/download/lootturn-demo-v1.0/LootTurn-1.0-Demo.zip)**  ·  [版本说明](https://github.com/DonkyLi/DonkyLi/releases/tag/lootturn-demo-v1.0)  ·  [我的爱发电主页](https://afdian.com/a/donky)
 
 解压后，用桌面版 Chrome 或 Edge 打开 `LootTurn-Demo.html`。支持中文和英文，断网也能用，图片只在本机处理。
 
@@ -24,4 +24,4 @@
 
 ---
 
-**LootTurn** turns a transparent PNG into a spinning pixel-art pickup. [Download the offline demo](https://raw.githubusercontent.com/DonkyLi/DonkyLi/main/downloads/LootTurn-1.0-Demo.zip), extract the ZIP and open `LootTurn-Demo.html` in a desktop Chromium browser. Preview your own artwork or export the three bundled examples as transparent sprite sheets.
+**LootTurn** turns a transparent PNG into a spinning pixel-art pickup. [Download the offline demo](https://github.com/DonkyLi/DonkyLi/releases/download/lootturn-demo-v1.0/LootTurn-1.0-Demo.zip), extract the ZIP and open `LootTurn-Demo.html` in a desktop Chromium browser. Preview your own artwork or export the three bundled examples as transparent sprite sheets.
