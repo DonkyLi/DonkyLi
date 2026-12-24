@@ -2,28 +2,30 @@
 
 我给独立游戏开发者和像素画师做小工具。我的爱发电主页是 **[donky · 像素动画工具和独立游戏素材](https://afdian.com/a/donky)**，欢迎来聊聊你想做的道具。
 
-## LootTurn · 像素道具动画工坊
+## 月刃 · 免费像素剑与 Godot 4 动画工程
 
-想让背包里的金币转一圈，不用逐帧重画。把一张透明 PNG 拖进 LootTurn，调好厚度、转速和高光，就能看到道具转起来的样子。
+![使用月刃原图实际导出的 24 帧循环。展示中的遗迹背景在 Blender 里另做](https://raw.githubusercontent.com/DonkyLi/DonkyLi/main/assets/moonblade.gif)
 
-![由 LootTurn 生成的红心、金币和宝石旋转动画](https://raw.githubusercontent.com/DonkyLi/DonkyLi/main/assets/lootturn-preview.gif)
+**[下载原图、透明图集和 Godot 示例工程](https://github.com/DonkyLi/DonkyLi/releases/download/moonblade-v1/Moonblade-Free.zip)**　·　[网页版备用下载与预览](https://lootturn-studio.slowgiant16.chatgpt.site/#kit)
 
-**[在线免费试用](https://lootturn-studio.slowgiant16.chatgpt.site/demo.html)**  ·  [下载离线试用版 · ZIP · 44 KB](https://github.com/DonkyLi/DonkyLi/releases/download/lootturn-demo-v1.0/LootTurn-1.0-Demo.zip)  ·  [版本说明](https://github.com/DonkyLi/DonkyLi/releases/tag/lootturn-demo-v1.0)
+解压后用 Godot 4.5.1 导入 `Godot/project.godot`，按 F5 看循环。也可以直接拿走 `Moonblade-24.png`，一行 24 格，每格 64 × 64 像素，每秒播放 16 帧。允许在个人和商业游戏或视频中使用、修改，无需署名。请勿单独转卖或重新分发素材包。Blender 展示背景未包含在工程内。
 
-可以直接在桌面版 Chrome 或 Edge 里试用。想离线使用，下载并解压试用包，打开 `LootTurn-Demo.html` 即可。工具支持中文和英文，图片只在本机处理。
+### [精灵图切帧 · 免费在线使用](https://lootturn-studio.slowgiant16.chatgpt.site/cut.html)
 
-- 用自己的 PNG 预览横转、纵转或平转，暂停后可以逐帧检查。
-- 用内置金币、红心和宝石免费导出透明 PNG 图集。试用版仅预览自定义素材，完整版支持批量导出、GIF、独立帧和计时 JSON。
-- 想直接在游戏里试？把随包附带的 `Sun-crest.png` 切成一行 24 格，每格 48 × 48 像素。打开最近邻采样，按每秒 16 帧循环播放，刚好 1.5 秒转一圈。
+已有 PNG 图集，就可以直接选行列、帧率和播放顺序，导出包含 SpriteFrames 和 AnimatedSprite2D 的 Godot 工程。[下载离线切帧工具](https://github.com/DonkyLi/DonkyLi/releases/download/moonblade-v1/SpriteFrames.html)
 
-已有兑换码？在[完整版兑换页](https://lootturn-studio.slowgiant16.chatgpt.site/redeem.html)输入兑换码即可下载。项目动态见[我的爱发电主页](https://afdian.com/a/donky)。
+## LootTurn · 从一张 PNG 做出旋转道具
 
-### 我是怎么做这个效果的
+月刃只画了正面。在 LootTurn 里选择横转，设厚度 9%、倾角 8°、浮动 3%、高光 54%，打开描边就能试出视频里的效果。背面是镜像，文字也会反过来。
 
-工具根据图标的透明边界生成有厚度的模型，再从不同角度渲染。所有帧共用同一缩放比例，避免旋转时道具忽大忽小。正反面互为镜像，带字的图案转到背面时文字也会反过来。
+**[试转自己的 PNG](https://lootturn-studio.slowgiant16.chatgpt.site/demo.html)**　·　[下载离线试用版](https://github.com/DonkyLi/DonkyLi/releases/download/lootturn-demo-v1.0/LootTurn-1.0-Demo.zip)　·　[爱发电完整版 ¥33.48](https://afdian.com/item/99956e48fa9a11f1ab2c52540083324c)
 
-示例动画可用于个人和商业游戏，具体许可见试用包中的 `LICENSE.txt`。代码、示例图形和文案在生成式 AI 辅助下完成，动画运行时无需调用 AI 服务。
+试用版可预览自己的图片，免费导出金币、红心和宝石。只有需要导出自定义素材、批量处理或输出 GIF 和逐帧文件时，才需要完整版。单人一次购买，建议使用桌面 Chrome 或 Edge。已有兑换码可去[兑换下载](https://lootturn-studio.slowgiant16.chatgpt.site/redeem.html)。
+
+工具、文案与素材有生成式 AI 辅助。图像处理在本机完成。
 
 ---
 
-**LootTurn** turns a transparent PNG into a spinning pixel-art pickup. [Try it in your browser](https://lootturn-studio.slowgiant16.chatgpt.site/demo.html) or [download the offline demo](https://github.com/DonkyLi/DonkyLi/releases/download/lootturn-demo-v1.0/LootTurn-1.0-Demo.zip) and open `LootTurn-Demo.html` after extracting the ZIP. Preview your own artwork or export the three bundled examples as transparent sprite sheets.
+**Free animated sword for Godot 4** · [Download PNG + project](https://github.com/DonkyLi/DonkyLi/releases/download/moonblade-v1/Moonblade-Free.zip) · [Sprite sheet to SpriteFrames](https://lootturn-studio.slowgiant16.chatgpt.site/cut.html) · [LootTurn demo](https://lootturn-studio.slowgiant16.chatgpt.site/demo.html)
+
+24 frames, 64 × 64 px, 16 fps. The sword can be used in personal and commercial games. The scenery is for display only. Preview custom icons for free. Custom exports require the paid edition.
